@@ -1,5 +1,13 @@
 ## Hi there 👋
+### Profile Moved
 
+This GitHub handle has moved to my primary profile: **[@anuragkaletha](https://github.com/anuragkaletha)**
+
+- **GitHub:** [github.com/anuragkaletha](https://github.com/anuragkaletha)
+- **LinkedIn:** [linkedin.com/in/anurag-kaletha](https://www.linkedin.com/in/anurag-kaletha/)
+- **Contact:** bt24cse003@nituk.ac.in
+
+Please visit **[@anuragkaletha](https://github.com/anuragkaletha)** for all my latest projects and repositories.
 <!--
 **is-neha/is-neha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
